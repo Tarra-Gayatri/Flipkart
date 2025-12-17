@@ -1,0 +1,408 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+body{
+    background-color:rgba(224, 219, 219, 0.403);
+}
+#nav{
+    width: 100%;
+    height: 65px;
+    background-color: white;
+    /* box-shadow: 0px 1px 5px 0px grey; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-size: 18px;
+    font-family: sans-serif;
+    position: sticky;
+    top: 0;
+    
+}
+
+.logo{
+    width: 14%;
+    height: inherit;
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+    
+}
+
+.search{
+    width: 49%;
+    height: 90%;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    
+}
+.icons{
+    width:45% ;
+    height: inherit;
+   
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.dots{
+    width: 13%;
+    height:inherit ;
+}
+.search > input{
+    width: 99%;
+    height: 40px;
+    border: none;
+    outline: none;
+    font-family: sans-serif;
+    background-color: rgb(215, 215, 222);
+    font-size: 22px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.search > i{
+    background-color:rgb(212, 212, 216) ;
+    height: 40px;
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+.login{
+    width: 130px;
+    height: 60px;
+}
+.cart{
+    width: 85px;
+    height: 60px;
+}
+.seller{
+     height: 60px;
+     width: 220px;
+    
+}
+
+.login,.cart,.seller,.dots{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+#header{
+    height: 150px;
+    width:97%;
+    background-color: white;
+    /* box-shadow:  1px 1px 5px 0px grey; */
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    margin-left: 30px;
+    margin-top: 10px; 
+}
+.minutes,.mobiles,.tv,.electronics,.fashion,.home,.beauty,.furniture,.flight,.grocery{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-weight: bolder;
+    font-size: 16px;
+    font-family: sans-serif;
+}
+#img1{
+    margin-top: 10px;
+    margin-left: 30px;
+}
+#smartphones{
+    height: 420px;
+    width: 99%;
+    background-color: white;
+    margin-left: 30px;
+    margin-top: 20px;
+}
+#smartphones > h2{
+    font-family: sans-serif;
+    padding-top: 25px;
+    padding-left: 20px;
+    font-size: 25px;
+}
+#phones{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 30px;
+}
+.apple,.vivo,.oppo,.galaxy,.moto{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   font-family: sans-serif;
+   font-size: 18px;
+   gap:20px;
+}
+#sec1{
+    height: 350px;
+    width: 98.5%;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+#card1{
+    margin-left: 25px;
+    margin-top: 8px;
+}
+#cards{
+    height: 600px;
+    width: inherit;
+    margin-left: 30px;
+    margin-top: 100px; 
+    background-color: white;
+    display: grid;
+    grid-template-columns: 470px 470px 470px;
+    grid-template-rows: 300px 300px;
+    /* column-gap: 5px; */
+    justify-content: space-around;
+   /* padding-left: 5px;
+   padding-right: 5px; */
+    
+}
+.appliancesCont{
+    height: 420px;
+    width: 97%;
+     margin-left: 30px;
+     background-color: white;
+}
+.appliancesCont > h2{
+    padding-left: 25px;
+    padding-top: 30px;
+    font-family: sans-serif;
+    font-size: 30px;
+}
+.appliances{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 40px;
+    font-family: sans-serif;
+    font-size: 18px;
+}
+.TV,.kitchen,.automatics,.home,.fridge,.ovens,.fans{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+.dealsCont{
+    height: 580px;
+    width: 97%;
+    margin-left: 30px;
+    margin-top: 30px; 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.fashiondeals{
+    height: 580px;
+    width: 600px;
+    background-color:white;
+    padding-top: 20px;
+    padding-left: 10px;
+    font-family: sans-serif;
+    font-size: 14px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.div{
+     display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+
+.div > .div1,.div2,.div3,.div4{
+    height: 230px;
+    width: 200px;
+    background-color: white;
+    border: 1px solid rgb(235, 234, 234);
+}
+.div1,.div2,.div3,.div4{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 14px;
+}
+.div1 > img{
+    padding-left: 30px;
+    padding-top: 10px;
+}
+.div1 > p{
+    padding-left: 10px;
+    padding-top: 2px;
+    font-size: larger;
+    font-family: sans-serif;
+}
+.div2 > img{
+    padding-left: 50px;
+    padding-top: 10px;
+}
+.div2 > p{
+    padding-left: 10px;
+    padding-top: 2px;
+    font-size: larger;
+    font-family: sans-serif;
+}
+.div3 > img{
+    padding-left: 40px;
+    padding-top: 10px;
+}
+.div3 > p{
+    padding-left: 10px;
+    padding-top: 2px;
+    font-size: larger;
+    font-family: sans-serif;
+}
+ 
+.div4 > img{
+    padding-left:30px;
+    padding-top: 10px;
+}
+.div4 > p{
+    padding-left: 10px;
+    padding-top: 2px;
+    font-size: larger;
+    font-family:  sans-serif;
+}
+.offers{
+    height: 200px;
+    width: 97%;
+    margin-left: 30px;
+    margin-top: 25px; 
+    background-color: white;
+    display: flex;  
+}
+.offers2{
+    height: 350px;
+    width: 97%;
+     margin-left: 30px;
+    margin-top: 25px; 
+     background-color: white;
+     display: flex;
+     justify-content: space-evenly;
+}
+.pricedrop{
+    height: 380px;
+    width: 97%;
+     margin-left: 30px;
+    margin-top: 25px; 
+     background-color: white;
+     font-family: sans-serif;
+}
+.pricedrop > h1{
+    padding-left: 20px;
+    padding-top: 20px;
+}
+.items{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 20px
+
+}
+.item1,.item2,.item3,.item4,.item5,.item6,.item7{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 18px;
+}
+/* img:hover{
+   transform: scale(1.1);
+    
+} */
+footer{
+    height: 400px;
+     width: 97%;
+     margin-left: 30px;
+    margin-top: 25px; 
+    background-color: black;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+}
+.footer{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 250px;
+    width: 100%
+}
+
+.box1,.box2,.box3,.box4,.box5,.box6{
+    height: 200px;
+    width: 300px;
+    padding: 10px;
+}
+li,ul{
+    color: white;
+    list-style: none;
+    font-family: sans-serif;
+    font-weight: bold;
+    padding-top: 2px;
+    font-size: 12px;
+}
+li:nth-child(1){
+    color: grey;
+    padding-bottom: 15px;
+}
+.box5{
+    border-left: 0.5px solid rgb(107, 105, 105);
+    padding-left: 50px;
+}
+.social{
+    color: white;
+    padding-top: 10px;
+    font-size: 20px;
+}
+.box5 > div  > p{
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+
+}
+.line{
+    height: 0.5px;
+    width: 100%;
+    background-color: rgb(105, 103, 103);
+
+}
+.last{
+    height: 30px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.last > div > i{
+    color: rgb(190, 190, 105);
+}
+.last > div > span{
+    padding-left: 5px;
+    color: white;
+    
+}
+li:hover{
+    text-decoration-line: underline;
+    cursor: pointer;
+}
+footer > p{
+    text-align: center;
+}
